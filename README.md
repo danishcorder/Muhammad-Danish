@@ -1,0 +1,98 @@
+# Muhammad Danish — Portfolio
+
+**Python Developer | Data Analyst | AI/ML Solution Builder**
+
+> "Building Intelligent Solutions for Real-World Problems. I turn complex business challenges into practical software, analytics, and intelligent automation."
+
+[![Portfolio Status](https://img.shields.io/badge/Status-Live%20Preview-success)](#)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](#)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?logo=fastapi)](#)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.28%2B-FF4B4B?logo=streamlit)](#)
+[![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikit-learn)](#)
+
+---
+
+## 🎯 Target Audiences & Value Proposition
+
+1. **Recruiters & Talent Acquisition**: Seeking Data Analyst, Python Developer, and AI/ML talent with solid mathematical grounding (BS Mathematics, Bahauddin Zakariya University).
+2. **Companies & Engineering Teams**: Seeking reliable Python workflow automation, FastAPI/WebSocket backends, and IoT hardware scale integration.
+3. **Business Clients**: Seeking end-to-end custom software solutions, inventory intelligence platforms, and operations digitization.
+
+---
+
+## 🚀 Flagship Projects
+
+### 1. [NEXUS Inventory Intelligence](projects.html#nexus)
+- **Domain**: AI / Machine Learning & Inventory Decision Support
+- **Focus**: Stockout risk prediction using `HistGradientBoosting`, demand forecasting, replenishment recommendations, multi-location inventory balancing, and automated n8n email alerts.
+- **Tech Stack**: Python, Streamlit, Pandas, Scikit-learn, HistGradientBoosting, n8n.
+- **Status**: Evolving Prototype (tested with synthetic multi-location FMCG distribution data).
+
+### 2. [Digital Materials Requisition Intelligence System](projects.html#msm)
+- **Domain**: Industrial Software & Workflow Automation
+- **Focus**: End-to-end factory requisition digitization: operator requests, GM approvals, digital signatures, automated barcode PDF generation (ReportLab), and storekeeper verification.
+- **Recognition**: Presented at the **Bahria University YES (Youth Entrepreneurship Scheme) Competition**.
+- **Tech Stack**: Python, FastAPI, PostgreSQL/SQL, JWT Authentication, Barcode PDF, Streamlit.
+
+### 3. [TexGauge IQ — Textile Quality Monitoring](https://danishcorder.github.io/TexGuage/index.html)
+- **Domain**: Industrial IoT & Applied Mathematical Quality Control
+- **Focus**: Real-time sliver and roving quality monitoring across Carding, Breaker, Finisher, and Simplex stages. Directly interfaces with industrial scales via PySerial (RS232) to compute CV%, G/Y%, and Hank Roving with automated pass/fail tolerance status.
+- **Tech Stack**: Python, FastAPI, WebSockets, PySerial, Applied Statistics.
+
+### 4. Commercial Operations & Dispatch Platform
+- **Domain**: Commercial Client Software Solution
+- **Focus**: Centralized operations hub replacing manual registers with automated multi-tier approval tracking, audit logs, and weekly management digests.
+- **Status**: Commercial engagement delivered with verified customer satisfaction and payment in full.
+
+### Additional Projects
+- **Portfolio Management Copilot**: Multi-asset portfolio allocation, risk-return metrics, and Markowitz efficient frontier rebalancing scenarios.
+- **Machine Learning Atlas**: Interactive educational platform visualizing decision boundaries and algorithmic formulations ([Live Demo](https://danishcorder.github.io/machine-learning-atlas/)).
+- **Industrial Production Forecasting System**: Time-series trend decomposition, daily/weekly/monthly output horizons.
+- **Water Delivery Management Platform**: Route optimization, bottle return ledgers, and billing reconciliation.
+
+---
+
+## 🛠️ Core Capabilities & Technical Arsenal
+
+- **Languages & Frameworks**: Python, SQL (PostgreSQL, SQLite), FastAPI, Streamlit, Flask, JavaScript (ES6+), HTML5, CSS3.
+- **Data Science & ML**: Pandas, NumPy, Scikit-learn, HistGradientBoosting, Matplotlib, Seaborn, Time-Series Forecasting, EDA.
+- **Industrial & Hardware**: WebSockets, PySerial (RS232/USB communication), ReportLab (Barcode PDFs), PyInstaller.
+- **Mathematics**: Probability Theory, Statistical Inference, Linear & Matrix Algebra, Numerical Optimization, Mathematical Modeling.
+- **Tooling & Cloud**: Git, GitHub, Linux (Bash), n8n Automation Workflows, Power BI, Vercel.
+
+---
+
+## 🏆 Honors & Recognition
+
+- **YES Competition Showcase (Bahria University)**: Presented the Digital Materials Requisition System.
+- **HEC Need-Based Scholarship**: Merit-based academic financial scholarship for undergraduate BS Mathematics.
+- **Prime Minister's Youth Laptop Scheme**: Merit-based academic technology award for higher education research.
+
+---
+
+## 📄 Curriculum Vitae (CV) & Availability
+
+- **Verified CV Path**: [`assets/documents/Muhammad-Danish-CV.pdf`](assets/documents/Muhammad-Danish-CV.pdf)
+- **Current Status**: **Available for full-time roles, internships, and commercial automation contracts.**
+- **Email**: [muhammaddanish2327@gmail.com](mailto:muhammaddanish2327@gmail.com)
+- **WhatsApp**: [+92 327 8917466](https://wa.me/923278917466)
+- **LinkedIn**: [linkedin.com/in/muhammad-danish-0b3727376](https://www.linkedin.com/in/muhammad-danish-0b3727376)
+- **GitHub**: [github.com/danishcorder](https://github.com/danishcorder)
+
+---
+
+## 💻 Development & Preview Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/danishcorder/Muhammad-Danish.git
+
+# Install dependencies
+npm install
+
+# Start development server on port 3000
+npm run dev
+
+# Build for production
+npm run build
+```
