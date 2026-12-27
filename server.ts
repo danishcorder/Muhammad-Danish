@@ -56,7 +56,7 @@ Flagship Projects:
    - Interactive educational web platform for exploring machine learning decision boundaries and algorithm intuition (https://danishcorder.github.io/machine-learning-atlas/).
 
 Additional Projects:
-- DactyloVox (live prototype, 2nd place in an AI hackathon): hand signs to speech, speech to captions, English and Urdu. https://dactylovox.vercel.app/welcome.html
+- DactyloVox (live prototype, 2nd place in the CASPAM AI Hackathon, December 2026, team project; video https://youtu.be/cPTPEhFiomk): hand signs to speech, speech to captions, English and Urdu. https://dactylovox.vercel.app/welcome.html
 - ExamFlow (live): multi-institution examination platform. https://examflow-drab.vercel.app
 - FeedOpt AI: poultry feed optimization, in development, not deployed.
 - FraudShield PK: R&D concept for fraud warnings on Android, not built.
