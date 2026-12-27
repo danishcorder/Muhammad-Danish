@@ -41,6 +41,13 @@ Flagship Projects:
 6. Machine Learning Atlas:
    - Interactive educational web platform for exploring machine learning decision boundaries and algorithm intuition (https://danishcorder.github.io/machine-learning-atlas/).
 
+Additional Projects:
+- DactyloVox (live prototype, 2nd place in an AI hackathon): hand signs to speech, speech to captions, English and Urdu. https://dactylovox.vercel.app/welcome.html
+- ExamFlow (live): multi-institution examination platform. https://examflow-drab.vercel.app
+- FeedOpt AI: poultry feed optimization, in development, not deployed.
+- FraudShield PK: R&D concept for fraud warnings on Android, not built.
+Positioning: AI Engineer, Forward Deployed Engineer, Machine Learning and Python Developer.
+
 Industrial Experience:
 - Masood Spinning Mill (Mahmood Group), Kabirwala: Industrial Data & Automation Intern. Mapped production flow, built digital quality measurement logs, analyzed multi-month output for shift forecasting, and standardized inventory master data.
 
@@ -52,7 +59,7 @@ Academic Honors & Distinctions:
 Contact & Availability:
 - Current Status: Available for full-time junior Data Analyst and Python Developer roles, AI/ML engineering, and contract software automation.
 - Direct Email: muhammaddanish2327@gmail.com
-- WhatsApp: +92 327 8917466
+- WhatsApp: +92 326 7370173 (local: 0326 7370173)
 - LinkedIn: https://www.linkedin.com/in/muhammad-danish-0b3727376
 - GitHub: https://github.com/danishcorder
 - Resume (CV): Downloadable on the website at assets/documents/Muhammad-Danish-CV.pdf.`;
@@ -91,7 +98,7 @@ function getDanishKnowledgeResponse(query: string): string {
   }
 
   if (query.includes('hire') || query.includes('contact') || query.includes('available') || query.includes('job') || query.includes('email') || query.includes('whatsapp') || query.includes('resume') || query.includes('cv')) {
-    return "Muhammad Danish is actively **available for hire**:\n\n• **Target Roles**: Junior Data Analyst, Python Developer, AI/ML Solution Builder, Automation Consultant.\n• **Engagement Types**: Full-time, remote, or contract client projects.\n• **Direct Email**: muhammaddanish2327@gmail.com\n• **WhatsApp**: +92 327 8917466\n• **LinkedIn**: https://www.linkedin.com/in/muhammad-danish-0b3727376\n• **GitHub**: https://github.com/danishcorder\n• **Resume**: Download the verified PDF directly from the navigation bar on this site!";
+    return "Muhammad Danish is actively **available for hire**:\n\n• **Target Roles**: Junior Data Analyst, Python Developer, AI/ML Solution Builder, Automation Consultant.\n• **Engagement Types**: Full-time, remote, or contract client projects.\n• **Direct Email**: muhammaddanish2327@gmail.com\n• **WhatsApp**: +92 326 7370173 (local: 0326 7370173)\n• **LinkedIn**: https://www.linkedin.com/in/muhammad-danish-0b3727376\n• **GitHub**: https://github.com/danishcorder\n• **Resume**: Download the verified PDF directly from the navigation bar on this site!";
   }
 
   if (query.includes('skill') || query.includes('stack') || query.includes('python') || query.includes('tech')) {

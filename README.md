@@ -75,7 +75,7 @@
 - **Verified CV Path**: [`assets/documents/Muhammad-Danish-CV.pdf`](assets/documents/Muhammad-Danish-CV.pdf)
 - **Current Status**: **Available for full-time roles, internships, and commercial automation contracts.**
 - **Email**: [muhammaddanish2327@gmail.com](mailto:muhammaddanish2327@gmail.com)
-- **WhatsApp**: [+92 327 8917466](https://wa.me/923278917466)
+- **WhatsApp**: [+92 326 7370173 (local: 0326 7370173)](https://wa.me/923267370173?text=Hi%20Muhammad%20Danish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect.)
 - **LinkedIn**: [linkedin.com/in/muhammad-danish-0b3727376](https://www.linkedin.com/in/muhammad-danish-0b3727376)
 - **GitHub**: [github.com/danishcorder](https://github.com/danishcorder)
 

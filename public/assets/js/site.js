@@ -5,7 +5,7 @@
   const navLinks = document.getElementById('nav-links');
   const year = document.getElementById('current-year');
 
-  // Sun and Moon SVG icons
+  // Sun and Moon SVG icons (Linear/Apple styled)
   const sunIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`;
   const moonIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
 
@@ -57,9 +57,19 @@
     year.textContent = String(new Date().getFullYear());
   }
 
-  // Interactive Project Filter (for projects.html)
+  // Scroll Indicator smooth scrolling
+  const scrollIndicator = document.getElementById('scroll-indicator');
+  if (scrollIndicator) {
+    scrollIndicator.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.getElementById('featured-work') || document.querySelector('section:nth-of-type(2)');
+      target?.scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+
+  // Interactive Project Filter (Supports projects.html and index.html)
   const filterButtons = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
+  const projectCards = document.querySelectorAll('.project-card, .compact-project-card');
 
   if (filterButtons.length > 0 && projectCards.length > 0) {
     filterButtons.forEach(btn => {
@@ -70,14 +80,36 @@
 
         projectCards.forEach(card => {
           const cardCategory = card.getAttribute('data-category') || '';
-          if (category === 'all' || cardCategory.includes(category)) {
-            card.style.display = 'grid';
+          const match = category === 'all' || cardCategory.includes(category);
+          if (match) {
+            card.style.display = card.classList.contains('compact-project-card') ? 'flex' : 'grid';
+            card.classList.add('revealed');
           } else {
             card.style.display = 'none';
           }
         });
       });
     });
+  }
+
+  // Scroll Reveal Animations via IntersectionObserver
+  const revealElements = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealElements.length > 0) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => observer.observe(el));
+  } else {
+    revealElements.forEach(el => el.classList.add('revealed'));
   }
 
   // Project Quick View Modal / Lightbox
@@ -89,7 +121,11 @@
 
   const openModal = (imgSrc, title, desc) => {
     if (!modal) return;
-    if (modalImg) modalImg.src = imgSrc;
+    if (modalImg) {
+      modalImg.src = imgSrc;
+      modalImg.alt = `${title} screenshot`;
+      modalImg.hidden = false;
+    }
     if (modalTitle) modalTitle.textContent = title;
     if (modalDesc) modalDesc.textContent = desc;
     modal.classList.add('open');
@@ -138,6 +174,62 @@
     });
   }
 
+  // Contact form
+  const form = document.getElementById('contact-form');
+  if (form) {
+    const status = document.getElementById('form-status');
+    const fields = [...form.querySelectorAll('[required]')];
+    form.noValidate = true;
+
+    const check = (field) => {
+      let message = '';
+      if (!field.value.trim()) message = 'Please fill in this field.';
+      else if (field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) message = 'Enter an email like name@example.com.';
+      document.getElementById(`${field.id}-err`).textContent = message;
+      field.setAttribute('aria-invalid', String(Boolean(message)));
+      return !message;
+    };
+    fields.forEach(f => f.addEventListener('input', () => {
+      if (f.getAttribute('aria-invalid') === 'true') check(f);
+    }));
+
+    const project = new URLSearchParams(window.location.search).get('project');
+    if (project) {
+      form.elements.inquiry_type.value = 'Project walkthrough';
+      form.elements.message.value = `I'd like a walkthrough of ${project.slice(0, 80)}.`;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const invalid = fields.filter(f => !check(f));
+      if (invalid.length) {
+        invalid[0].focus();
+        return;
+      }
+      // Until a real form ID is set, open the visitor's email app instead of losing the message
+      if (form.action.includes('YOUR_FORM_ID')) {
+        const data = new FormData(form);
+        const body = `${data.get('message')}\n\n${data.get('name')} (${data.get('email')})`;
+        window.location.href = `mailto:muhammaddanish2327@gmail.com?subject=${encodeURIComponent(data.get('inquiry_type'))}&body=${encodeURIComponent(body)}`;
+        status.textContent = 'Opening your email app. Press send there to deliver the message.';
+        return;
+      }
+      const button = form.querySelector('[type="submit"]');
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error();
+        form.reset();
+        status.textContent = 'Message sent. Thank you.';
+      } catch {
+        status.textContent = 'The message was not sent. Please try again, or email muhammaddanish2327@gmail.com.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+
   // ==========================================
   // GEMINI AI AGENT: "Danish AI Assistant"
   // ==========================================
@@ -149,11 +241,10 @@
   const chatSendBtn = document.getElementById('chat-send-btn');
   const chatTyping = document.getElementById('chat-typing');
 
-  // Maintain conversation history for multi-turn Gemini API
   let conversationHistory = [
     {
       role: 'model',
-      content: 'Hello! I am Danish AI, the portfolio assistant for Muhammad Danish. I can tell you all about his machine learning projects, industrial automation work at Masood Spinning Mill, mathematical background, and availability for hire. What would you like to know?'
+      content: 'Hello! I am **Danish AI**, the interactive assistant for Muhammad Danish. I can tell you about his machine learning models, industrial automation projects, BS Mathematics background, and availability for hire. What would you like to know?'
     }
   ];
 
@@ -182,8 +273,11 @@
     const msgDiv = document.createElement('div');
     msgDiv.className = `chat-msg ${role === 'user' ? 'user' : 'bot'}`;
     
-    // Basic formatting for bullet points and linebreaks
-    const formatted = text
+    // Formatting for markdown bold and linebreaks
+    const safe = role === 'user'
+      ? text.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      : text;
+    const formatted = safe
       .replace(/\n\n/g, '<br><br>')
       .replace(/\n/g, '<br>')
       .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
@@ -197,17 +291,14 @@
     const text = messageText.trim();
     if (!text) return;
 
-    // Open drawer if not already open
     if (chatDrawer && !chatDrawer.classList.contains('open')) {
       chatDrawer.classList.add('open');
     }
 
-    // Add user message to UI and history
     renderMessage('user', text);
     conversationHistory.push({ role: 'user', content: text });
     if (chatInput) chatInput.value = '';
 
-    // Show typing indicator
     if (chatTyping) {
       chatTyping.classList.add('active');
       chatMessages?.appendChild(chatTyping);
@@ -228,14 +319,13 @@
       const data = await response.json();
       const reply = data.reply || "I didn't receive an answer. Please try asking again.";
 
-      // Remove typing and render bot response
       if (chatTyping) chatTyping.classList.remove('active');
       renderMessage('model', reply);
       conversationHistory.push({ role: 'model', content: reply });
     } catch (err) {
       console.error('Chat error:', err);
       if (chatTyping) chatTyping.classList.remove('active');
-      renderMessage('model', "I apologize, but I couldn't connect right now. You can also reach Danish directly at muhammaddanish2327@gmail.com or via WhatsApp at +92 327 8917466.");
+      renderMessage('model', "I apologize, but I couldn't connect right now. You can also reach Danish directly at muhammaddanish2327@gmail.com or via WhatsApp at +92 326 7370173 (local: 0326 7370173).");
     }
   };
 
@@ -250,7 +340,7 @@
     }
   });
 
-  // Suggestion chips handler (both in chat drawer and hero)
+  // Suggestion chips
   document.querySelectorAll('.chat-suggestion-chip, .prompt-chip').forEach(chip => {
     chip.addEventListener('click', () => {
       const prompt = chip.getAttribute('data-prompt') || chip.textContent;

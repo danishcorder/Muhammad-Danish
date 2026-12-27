@@ -103,7 +103,7 @@
         }
       });
     }, {
-      threshold: 0.1,
+      threshold: 0,
       rootMargin: '0px 0px -40px 0px'
     });
 
@@ -121,7 +121,11 @@
 
   const openModal = (imgSrc, title, desc) => {
     if (!modal) return;
-    if (modalImg) modalImg.src = imgSrc;
+    if (modalImg) {
+      modalImg.src = imgSrc;
+      modalImg.alt = `${title} screenshot`;
+      modalImg.hidden = false;
+    }
     if (modalTitle) modalTitle.textContent = title;
     if (modalDesc) modalDesc.textContent = desc;
     modal.classList.add('open');
@@ -170,6 +174,62 @@
     });
   }
 
+  // Contact form
+  const form = document.getElementById('contact-form');
+  if (form) {
+    const status = document.getElementById('form-status');
+    const fields = [...form.querySelectorAll('[required]')];
+    form.noValidate = true;
+
+    const check = (field) => {
+      let message = '';
+      if (!field.value.trim()) message = 'Please fill in this field.';
+      else if (field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) message = 'Enter an email like name@example.com.';
+      document.getElementById(`${field.id}-err`).textContent = message;
+      field.setAttribute('aria-invalid', String(Boolean(message)));
+      return !message;
+    };
+    fields.forEach(f => f.addEventListener('input', () => {
+      if (f.getAttribute('aria-invalid') === 'true') check(f);
+    }));
+
+    const project = new URLSearchParams(window.location.search).get('project');
+    if (project) {
+      form.elements.inquiry_type.value = 'Project walkthrough';
+      form.elements.message.value = `I'd like a walkthrough of ${project.slice(0, 80)}.`;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const invalid = fields.filter(f => !check(f));
+      if (invalid.length) {
+        invalid[0].focus();
+        return;
+      }
+      // Until a real form ID is set, open the visitor's email app instead of losing the message
+      if (form.action.includes('YOUR_FORM_ID')) {
+        const data = new FormData(form);
+        const body = `${data.get('message')}\n\n${data.get('name')} (${data.get('email')})`;
+        window.location.href = `mailto:muhammaddanish2327@gmail.com?subject=${encodeURIComponent(data.get('inquiry_type'))}&body=${encodeURIComponent(body)}`;
+        status.textContent = 'Opening your email app. Press send there to deliver the message.';
+        return;
+      }
+      const button = form.querySelector('[type="submit"]');
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error();
+        form.reset();
+        status.textContent = 'Message sent. Thank you.';
+      } catch {
+        status.textContent = 'The message was not sent. Please try again, or email muhammaddanish2327@gmail.com.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+
   // ==========================================
   // GEMINI AI AGENT: "Danish AI Assistant"
   // ==========================================
@@ -214,7 +274,10 @@
     msgDiv.className = `chat-msg ${role === 'user' ? 'user' : 'bot'}`;
     
     // Formatting for markdown bold and linebreaks
-    const formatted = text
+    const safe = role === 'user'
+      ? text.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      : text;
+    const formatted = safe
       .replace(/\n\n/g, '<br><br>')
       .replace(/\n/g, '<br>')
       .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
@@ -262,7 +325,7 @@
     } catch (err) {
       console.error('Chat error:', err);
       if (chatTyping) chatTyping.classList.remove('active');
-      renderMessage('model', "I apologize, but I couldn't connect right now. You can also reach Danish directly at muhammaddanish2327@gmail.com or via WhatsApp at +92 327 8917466.");
+      renderMessage('model', "I apologize, but I couldn't connect right now. You can also reach Danish directly at muhammaddanish2327@gmail.com or via WhatsApp at +92 326 7370173 (local: 0326 7370173).");
     }
   };
 

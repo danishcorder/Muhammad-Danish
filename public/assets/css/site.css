@@ -2050,3 +2050,158 @@ body.light-theme .nav-links .active-page {
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   FLOATING ACTIONS (Ask Danish AI + WhatsApp)
+   ========================================================================== */
+.fab-stack {
+  position: fixed;
+  right: calc(24px + env(safe-area-inset-right, 0px));
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.fab-stack .chat-launcher-btn { position: static; }
+.wa-fab {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.wa-fab:hover { background: #1EBE5D; }
+.wa-fab-online {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #4ade80;
+  border: 2px solid var(--card-solid);
+}
+.wa-fab-label {
+  position: absolute;
+  right: calc(100% + 10px);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--card-solid);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow-md);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+.wa-fab:hover .wa-fab-label,
+.wa-fab:focus-visible .wa-fab-label { opacity: 1; }
+.footer-inner { padding-bottom: 156px; }
+.chat-drawer { bottom: 160px; height: min(600px, calc(100dvh - 184px)); visibility: hidden; }
+.chat-drawer.open { visibility: visible; }
+
+/* Below this width the buttons would sit over page content, so use a compact AI button */
+@media (max-width: 1400px) {
+  .fab-stack { align-items: center; }
+  .fab-stack .chat-launcher-btn { width: 48px; height: 48px; padding: 0; justify-content: center; }
+  .fab-stack .chat-launcher-btn span { display: none; }
+  .fab-stack .chat-launcher-avatar { width: 34px; height: 34px; }
+}
+@media (max-width: 768px) {
+  .fab-stack { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); gap: 10px; }
+  .wa-fab { width: 48px; height: 48px; }
+  .wa-fab svg { width: 26px; height: 26px; }
+  .wa-fab-label { display: none; }
+  .footer-inner { padding-bottom: 136px; }
+  .chat-drawer { bottom: 16px; height: calc(100dvh - 32px); }
+  body:has(.chat-drawer.open) .fab-stack { visibility: hidden; }
+}
+
+/* ==========================================================================
+   BADGES, LAYOUT FIXES, HERO BADGE CONTRAST
+   ========================================================================== */
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-row span, .stack span, .project-evidence span { white-space: nowrap; }
+.skills-grid > *, .experience-card > *, .project-card > * { min-width: 0; }
+.education-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+@media (max-width: 768px) {
+  .education-grid, .experience-card { grid-template-columns: minmax(0, 1fr); }
+  .experience-card { padding: 22px; }
+}
+.modal-img[hidden] { display: none; }
+
+.floating-meta-badge { left: 14px; right: 14px; bottom: 14px; padding: 10px 12px; flex-wrap: wrap; gap: 6px 10px; }
+.floating-meta-badge strong { font-size: 0.76rem; white-space: nowrap; }
+.floating-meta-badge span { font-size: 0.72rem; color: var(--text-secondary); }
+body.light-theme .floating-meta-badge { background: rgba(15, 23, 42, 0.92); border-color: rgba(255, 255, 255, 0.16); }
+body.light-theme .floating-meta-badge strong { color: #fff !important; }
+body.light-theme .floating-meta-badge span { color: #e2e8f0; }
+
+/* ==========================================================================
+   CONTACT FORM + VERIFIED-DETAIL FIELDS
+   ========================================================================== */
+.form-card { padding: 28px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.form-card > p { color: var(--text-secondary); }
+#contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.field-wide { grid-column: 1 / -1; }
+.field label { font-size: 0.86rem; font-weight: 600; }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--card-solid);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+.field textarea { resize: vertical; }
+.field [aria-invalid="true"] { border-color: #ef4444; }
+.field-error { color: #f87171; font-size: 0.8rem; }
+body.light-theme .field-error { color: #b91c1c; }
+.form-status { margin: 4px 0 0; color: var(--text-secondary); }
+@media (max-width: 600px) { #contact-form { grid-template-columns: 1fr; } .form-card { padding: 20px; } }
+.verify-fields:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0; font-size: 0.8rem; }
+.verify-fields dt { color: var(--muted); }
+.verify-fields dd { margin: 0; font-weight: 600; }
+
+/* Phone header: the contact button moves into the menu so the toggles stay on screen */
+.nav-links .nav-menu-contact { display: none; }
+@media (max-width: 600px) {
+  .site-header { padding-left: 12px; padding-right: 12px; }
+  .nav-shell { gap: 8px; padding-left: 12px; padding-right: 8px; }
+  .nav-actions { gap: 6px; }
+  .nav-actions .btn { display: none; }
+  .nav-links .nav-menu-contact { display: block; }
+  .hero-cta-group .btn, .filter-btn { max-width: 100%; }
+  .filter-bar { border-radius: var(--radius-lg); }
+}
+@media (max-width: 600px) {
+  .btn { white-space: normal; text-align: center; max-width: 100%; }
+  .contact-grid, .audience-grid, .skills-grid, .flagship-grid-2x2, .hero-grid, .about-hero-grid, .snapshot-grid { grid-template-columns: minmax(0, 1fr); }
+  .snapshot-grid div:nth-child(n) { padding-left: 0; padding-right: 0; border-left: 0; }
+  .contact-card { min-width: 0; }
+}
+@media (max-width: 360px) {
+  .stack span, .chip-row span { font-size: 0.7rem; padding-left: 8px; padding-right: 8px; }
+  article.compact-project-card { padding: 16px !important; }
+}
+
+.project-card .project-body { justify-content: flex-start; }
+.case-study { margin-bottom: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+.case-study summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.case-study h4 { margin: 14px 0 2px; font-size: 0.88rem; }
+.case-study p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); }
+.concept-art { height: 100%; display: grid; place-items: center; padding: 20px; text-align: center; color: #fff; font: 600 clamp(1.4rem, 3vw, 2rem) var(--font-mono); }
+.concept-feedopt { background: linear-gradient(135deg, #3f2d0c, #166534); }
+.concept-fraudshield { background: linear-gradient(135deg, #111827, #9f1239); }
