@@ -35,7 +35,7 @@
   }</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 </head>
-<body>
+<body><script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||!t&&matchMedia('(prefers-color-scheme: light)').matches)document.body.classList.add('light-theme')}catch(e){}</script>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- Clean Navigation -->
@@ -53,7 +53,10 @@
       <span class="active-page" aria-current="page">About</span>
       <a class="nav-menu-contact" href="contact.html">Get in Touch</a>
     </div>
-    <div class="nav-actions">
+    <div class="nav-actions"><button class="chat-launcher-btn" id="chat-launcher-btn" type="button" aria-label="Open Danish AI Assistant">
+  <img src="assets/images/profile-dp.jpg" alt="Danish AI" class="chat-launcher-avatar">
+  <span>Ask Danish AI</span>
+</button>
       <a href="contact.html" class="btn primary" style="min-height: 38px; padding: 0 16px; font-size: 0.85rem;">Get in Touch</a>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"></button>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
@@ -63,171 +66,22 @@
   </nav>
 </header>
 
-<main id="main">
-<!-- Editorial Hero -->
-<section class="page-hero section">
-  <div class="page-hero-copy">
-    <span class="eyebrow">Professional Profile</span>
-    <h1>Applied Mathematics &amp; Production Software</h1>
-    <p>How rigorous mathematical training at Bahauddin Zakariya University combines with industrial shop-floor experience to build resilient Python systems, predictive models, and business automation.</p>
-  </div>
-</section>
-
-<!-- Prominent Portrait & Story Section -->
-<section class="section" style="padding-top: 0;">
-  <div class="about-hero-grid">
-    
-    <!-- Prominent Portrait Column -->
-    <div class="prominent-portrait-frame">
-      <img src="assets/images/profile-photo.jpg" width="1000" height="1250" alt="Muhammad Danish in his workspace" class="prominent-portrait-img">
-      <div class="prominent-caption">
-        <strong>Muhammad Danish</strong>
-        <span>AI Engineer · Forward Deployed Engineer</span>
-        <div class="status-card" style="margin: 12px auto 8px; width: 100%;">
-          <div class="status-dot"></div>
-          <div>
-            <strong>Available for Hire</strong>
-            <small>Full-Time Roles · Remote · Custom Contracts</small>
-          </div>
-        </div>
-        <div style="display:flex; gap:8px; justify-content:center; margin-top:14px;">
-          <a class="btn primary" href="mailto:muhammaddanish2327@gmail.com" style="min-height:36px; padding:0 14px; font-size:0.82rem;">Email Directly</a>
-          <a class="btn secondary" href="assets/documents/Muhammad-Danish-CV.pdf" download="Muhammad-Danish-CV.pdf" type="application/pdf" style="min-height:36px; padding:0 14px; font-size:0.82rem;">Resume PDF</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Narrative & Snapshot Column -->
-    <div class="about-story">
-      <span class="eyebrow">Engineering Philosophy</span>
-      <h2>Engineering with First Principles</h2>
-      <p>I approach software development and data science through a first-principles mathematical lens. Instead of treating machine learning models as black boxes or relying on fragile script templates, I leverage formal training in probability, linear algebra, and multivariate optimization to diagnose data distributions, evaluate feature collinearity, and select appropriate algorithms with confidence.</p>
-      
-      <p>My work spans two closely connected worlds: <strong>industrial software systems</strong> that digitize physical workflows and factory shop-floors (such as the Digital Materials Requisition System and TexGauge IQ at Masood Spinning Mill), and <strong>predictive intelligence pipelines</strong> that turn messy enterprise data into clear operational decisions (such as the NEXUS Inventory Intelligence platform and commercial dispatch hubs).</p>
-
-      <p>When working with companies or private clients, my priority is straightforward: understand the human and business workflow thoroughly, design clean data structures, automate repetitive manual steps, and ship stable software that solves real operational bottlenecks.</p>
-
-      <!-- Quantitative Snapshot Table -->
-      <div style="margin-top: 28px;">
-        <h3 style="font-size: 1.15rem; margin-bottom: 12px;">Quick Technical Snapshot</h3>
-        <dl class="snapshot-grid">
-          <div>
-            <dt>Core Specialization</dt>
-            <dd>Python Backend · Predictive ML · Process Digitization</dd>
-          </div>
-          <div>
-            <dt>Academic Foundation</dt>
-            <dd>BS Mathematics (2023–2027), BZU Multan</dd>
-          </div>
-          <div>
-            <dt>Primary Stack</dt>
-            <dd>Python, FastAPI, Streamlit, Scikit-learn, Pandas, PostgreSQL</dd>
-          </div>
-          <div>
-            <dt>Hardware &amp; Protocols</dt>
-            <dd>PySerial (RS232/USB Scales), WebSockets, Webhooks (n8n)</dd>
-          </div>
-          <div>
-            <dt>Industry Experience</dt>
-            <dd>Textile Spinning (Masood Spinning Mill) · Commercial Client Delivery</dd>
-          </div>
-          <div>
-            <dt>Location &amp; Availability</dt>
-            <dd>Punjab, Pakistan · Available for Remote &amp; On-Site Engagement</dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Education & Academic Foundation -->
-<section class="section section-tight">
-  <div class="section-heading">
-    <span class="eyebrow">Academic Rigor</span>
-    <h2>Education &amp; Quantitative Training</h2>
-    <p>How deep coursework in applied mathematics translates directly into algorithm engineering, statistical validity, and computational efficiency.</p>
-  </div>
-
-  <article class="compact-project-card" style="padding: 28px; margin-bottom: 24px;">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
-      <div>
-        <span class="tag">Undergraduate Degree</span>
-        <h3 style="font-size:1.4rem; margin:6px 0 2px;">Bachelor of Science in Mathematics</h3>
-        <p style="color:var(--text-secondary); margin:0; font-weight:600;">Bahauddin Zakariya University (BZU), Multan</p>
-      </div>
-      <span style="font-family:var(--font-mono); font-size:0.84rem; color:var(--accent); background:var(--card-2); border:1px solid var(--line); padding:4px 10px; border-radius:4px;">
-        2023 — 2027 · In Progress
-      </span>
-    </div>
-    
-    <p style="color:var(--muted); line-height:1.6; margin:0 0 18px;">
-      Coursework spans probability theory, mathematical statistics, linear and matrix algebra, multivariate calculus, numerical methods, and mathematical modeling. This quantitative grounding enables me to understand convergence behaviors in gradient boosted estimators, calculate exact variance propagation in industrial measurement instruments, and structure high-dimensional feature spaces cleanly.
-    </p>
-
-    <div class="stack">
-      <span>Probability &amp; Mathematical Statistics</span>
-      <span>Linear &amp; Matrix Algebra</span>
-      <span>Multivariate Calculus</span>
-      <span>Numerical Optimization</span>
-      <span>Statistical Inference</span>
-      <span>Mathematical Modeling</span>
-    </div>
-  </article>
-
-  <!-- Honors & Recognition Cards -->
-  <div class="audience-grid">
-    <div class="audience-card">
-      <div class="audience-label">Project Competition</div>
-      <h3>Bahria University YES Showcase</h3>
-      <p>Demonstrated the Digital Materials Requisition Intelligence System at the Bahria University Youth Entrepreneurship Scheme (YES) Competition, presenting industrial workflow digitization and automated approval workflows.</p>
-    </div>
-
-    <div class="audience-card">
-      <div class="audience-label">National Merit Honor</div>
-      <h3>HEC Need-Based Scholarship</h3>
-      <p>Selected on high competitive merit for full undergraduate academic financial sponsorship by the Higher Education Commission (HEC) of Pakistan in recognition of consistent academic excellence.</p>
-    </div>
-
-    <div class="audience-card">
-      <div class="audience-label">Technology Award</div>
-      <h3>Prime Minister's Laptop Award</h3>
-      <p>Awarded modern workstation hardware under the Government of Pakistan's National Merit Initiative to facilitate advanced computational mathematics, machine learning modeling, and open-source development.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section section-tight award" id="awards">
+<main id="main"><section class="section case"><h1>About me</h1><p>I approach software development and data science through a first-principles mathematical lens. Instead of treating machine learning models as black boxes or relying on fragile script templates, I leverage formal training in probability, linear algebra, and multivariate optimization to diagnose data distributions, evaluate feature collinearity, and select appropriate algorithms with confidence.</p><p>My work spans two closely connected worlds: <strong>industrial software systems</strong> that digitize physical workflows and factory shop-floors (such as the Digital Materials Requisition System and TexGauge IQ at Masood Spinning Mill), and <strong>predictive intelligence pipelines</strong> that turn messy enterprise data into clear operational decisions (such as the NEXUS Inventory Intelligence platform and commercial dispatch hubs).</p><p>When working with companies or private clients, my priority is straightforward: understand the human and business workflow thoroughly, design clean data structures, automate repetitive manual steps, and ship stable software that solves real operational bottlenecks.</p><p>Languages: English (fluent), Urdu (fluent), Chinese (basic).</p></section><section class="section case"><h2>Timeline</h2><ul class="timeline"><li><time>12–13 Dec 2026</time><div><strong>2nd place, CASPAM AI Hackathon</strong><span>DactyloVox, team of three. <a href="#awards">Certificate and video</a></span></div></li><li><time>Jun–Aug 2026</time><div><strong>Internship, Masood Spinning Mill</strong><span>Industrial automation</span></div></li><li><time>2023–2027</time><div><strong>BS Mathematics, Bahauddin Zakariya University</strong><span>CASPAM. Probability, statistics, linear algebra, optimization</span></div></li><li><time>2026</time><div><strong>Python &amp; AI certification</strong><span>DigiSkills</span></div></li><li><time>2024</time><div><strong>Freelancing certification</strong><span>DigiSkills</span></div></li><li><time>Recognition</time><div><strong>Bahria University YES Showcase</strong><span>Requisition system demonstration</span></div></li><li><time>Recognition</time><div><strong>HEC Need-Based Scholarship</strong><span></span></div></li><li><time>Recognition</time><div><strong>Prime Minister’s Youth Laptop Scheme</strong><span></span></div></li></ul></section><section class="section section-tight award" id="awards">
   <div class="section-heading reveal">
     <h2>2nd place, CASPAM AI Hackathon</h2>
     <p>Our team built DactyloVox in a 48-hour hackathon at Bahauddin Zakariya University, 12–13 December 2026, with Muqtasid Khan and Muhammad Talha Khan.</p>
   </div>
   <div class="award-grid">
     <figure class="award-video reveal">
-      <iframe src="https://www.youtube-nocookie.com/embed/cPTPEhFiomk" title="DactyloVox video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <button type="button" class="video-facade" data-video="cPTPEhFiomk" aria-label="Play the DactyloVox video"><img srcset="assets/images/dactylovox-640.webp 640w, assets/images/dactylovox.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/dactylovox.webp" width="1280" height="720" loading="lazy" alt=""><span>▶ Play video</span></button>
       <figcaption>Watch DactyloVox. <a href="https://youtu.be/cPTPEhFiomk" target="_blank" rel="noopener noreferrer">Open on YouTube</a></figcaption>
     </figure>
     <figure class="award-cert reveal">
-      <a href="assets/images/hackathon-certificate.webp" target="_blank" rel="noopener"><img src="assets/images/hackathon-certificate.webp" width="1200" height="800" loading="lazy" alt="Certificate of Achievement: second place for DactyloVox at the CASPAM AI Hackathon"></a>
+      <a href="assets/images/hackathon-certificate.webp" target="_blank" rel="noopener"><img srcset="assets/images/hackathon-certificate-640.webp 640w, assets/images/hackathon-certificate.webp 1200w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/hackathon-certificate.webp" width="1200" height="800" loading="lazy" alt="Certificate of Achievement: second place for DactyloVox at the CASPAM AI Hackathon"></a>
       <figcaption>Certificate of Achievement, 18 December 2026</figcaption>
     </figure>
   </div>
-</section>
-
-<section class="section section-tight" id="certifications">
-  <div class="section-heading reveal"><h2>Certifications and languages</h2></div>
-  <ul class="cert-list reveal">
-    <li><strong>Python &amp; AI</strong><span>DigiSkills, 2026</span></li>
-    <li><strong>Freelancing</strong><span>DigiSkills, 2024</span></li>
-    <li><strong>Languages</strong><span>English (fluent), Urdu (fluent), Chinese (basic)</span></li>
-  </ul>
-</section>
-
-
-
-<!-- Direct Contact Banner -->
-<section class="section section-tight">
+</section><section class="section section-tight">
   <div class="contact-cta">
     <div>
       <span class="eyebrow">Direct Contact</span>
@@ -239,15 +93,11 @@
       <a class="btn secondary" href="contact.html">View All Channels</a>
     </div>
   </div>
-</section>
-</main>
+</section></main>
 
 <!-- FLOATING DANISH AI AGENT CHATBOT LAUNCHER -->
 <div class="fab-stack">
-<button class="chat-launcher-btn" id="chat-launcher-btn" type="button" aria-label="Open Danish AI Assistant">
-  <img src="assets/images/profile-dp.jpg" alt="Danish AI" class="chat-launcher-avatar">
-  <span>Ask Danish AI</span>
-</button>
+
   <a class="wa-fab" href="https://wa.me/923267370173?text=Hi%20Muhammad%20Danish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Chat with Muhammad Danish on WhatsApp">
     <span class="wa-fab-label" aria-hidden="true">Chat on WhatsApp</span>
     <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>

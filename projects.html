@@ -35,7 +35,7 @@
   }</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 </head>
-<body>
+<body><script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||!t&&matchMedia('(prefers-color-scheme: light)').matches)document.body.classList.add('light-theme')}catch(e){}</script>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- Premium Floating Navigation -->
@@ -53,7 +53,10 @@
       <a href="about.html">About</a>
       <a class="nav-menu-contact" href="contact.html">Get in Touch</a>
     </div>
-    <div class="nav-actions">
+    <div class="nav-actions"><button class="chat-launcher-btn" id="chat-launcher-btn" type="button" aria-label="Open Danish AI Assistant">
+  <img src="assets/images/profile-dp.jpg" alt="Danish AI" class="chat-launcher-avatar">
+  <span>Ask Danish AI</span>
+</button>
       <a href="contact.html" class="btn primary" style="min-height: 38px; padding: 0 16px; font-size: 0.85rem;">Get in Touch</a>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"></button>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
@@ -88,45 +91,30 @@
   <div class="project-list">
     
     <article class="project-card reveal" id="dactylovox" data-category="ai-ml python">
-      <div class="project-media-wrap"><img src="assets/images/dactylovox.webp" width="1280" height="720" loading="lazy" alt="DactyloVox screenshot"></div>
+      <div class="project-media-wrap"><img srcset="assets/images/dactylovox-640.webp 640w, assets/images/dactylovox.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/dactylovox.webp" width="1280" height="720" loading="lazy" alt="DactyloVox screenshot"></div>
       <div class="project-body">
         <div class="project-top"><div class="meta-unboxed"><span>AI and assistive technology</span><span>Startup</span><span>Live prototype</span></div><h2>DactyloVox</h2></div>
         <div class="project-facts"><p>Turns hand signs into spoken sentences and speech into live captions, on one phone or two.</p></div>
         <div class="stack"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>MediaPipe</span><span>k-NN</span><span>Groq API</span><span>Neon Postgres</span></div>
         <div class="project-evidence"><span>2nd place, CASPAM AI Hackathon</span></div>
-        <details class="case-study"><summary>Read case study</summary><h4>Problem</h4><p>Deaf, hard-of-hearing and hearing people often lack a shared way to hold a conversation.</p><h4>Motivation</h4><p>Communication should work on phones people already own, without uploading video.</p><h4>Solution</h4><p>A signer screen and a hearing screen joined by a room link: signs become speech, speech becomes captions with one-tap replies.</p><h4>Architecture</h4><p>MediaPipe landmarks on the device, then a classifier, then a FastAPI service that calls Groq for sentence building. Rooms use Neon Postgres.</p><h4>Implementation and mathematics</h4><p>Each hand frame becomes a 63-value vector (21 points in 3D), centred on the wrist, scaled by palm size and roll-normalised. A k-nearest-neighbour classifier learns new signs from a few samples.</p><h4>Features</h4><p>Teach your own signs, English and Urdu, neural voice with browser fallback, SOS, practice and coaching modes.</p><h4>Challenges and solutions</h4><p>Accidental words are filtered by holding a sign to confirm it. If the AI service is unavailable, rule-based fallbacks take over.</p><h4>Results and limits</h4><p>Won 2nd place in the 48-hour CASPAM AI Hackathon (12–13 December 2026) as a team of three: Muqtasid Khan, Muhammad Danish and Muhammad Talha Khan. <a class="text-link" href="about.html#awards">See the certificate</a>. Verified Pakistan Sign Language recognition and PSL video output are not available yet.</p></details>
-        <div class="project-actions"><button type="button" class="btn secondary project-quick-view">Quick View</button><a class="btn primary" href="https://dactylovox.vercel.app/welcome.html" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a class="btn ghost" href="https://github.com/danishcorder/DactyloVox" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a><a class="btn ghost" href="https://youtu.be/cPTPEhFiomk" target="_blank" rel="noopener noreferrer">Watch Video ↗</a></div>
+        
+        <div class="project-actions"><a class="btn primary" href="case-dactylovox.html">Case study →</a><button type="button" class="btn secondary project-quick-view">Quick View</button><a class="btn primary" href="https://dactylovox.vercel.app/welcome.html" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a class="btn ghost" href="https://github.com/danishcorder/DactyloVox" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a><a class="btn ghost" href="https://youtu.be/cPTPEhFiomk" target="_blank" rel="noopener noreferrer">Watch Video ↗</a></div>
       </div>
     </article>
-
-    <article class="project-card reveal" id="examflow" data-category="python">
-      <div class="project-media-wrap"><img src="assets/images/examflow.webp" width="1280" height="720" loading="lazy" alt="ExamFlow screenshot"></div>
+<article class="project-card reveal" id="examflow" data-category="python">
+      <div class="project-media-wrap"><img srcset="assets/images/examflow-640.webp 640w, assets/images/examflow.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/examflow.webp" width="1280" height="720" loading="lazy" alt="ExamFlow screenshot"></div>
       <div class="project-body">
         <div class="project-top"><div class="meta-unboxed"><span>Web application</span><span>Software engineering</span><span>Live</span></div><h2>ExamFlow</h2></div>
         <div class="project-facts"><p>A multi-institution platform for building, running, grading and publishing examinations.</p></div>
         <div class="stack"><span>TypeScript</span><span>React 19</span><span>TanStack Start</span><span>Supabase</span><span>PostgreSQL RLS</span><span>Vitest</span></div>
         <div class="project-evidence"><span>Live demo workspace</span></div>
-        <details class="case-study"><summary>Read case study</summary><h4>Problem</h4><p>Institutions need to prepare questions, run timed exams, grade fairly and release results in one place.</p><h4>Motivation</h4><p>A lost connection or a changed question paper should not undermine a student’s result.</p><h4>Solution</h4><p>Separate workspaces for administrators, teachers, students and invigilators.</p><h4>Architecture</h4><p>React and TanStack Start front end with server functions, on Supabase PostgreSQL. Row-Level Security keeps each institution’s data apart.</p><h4>Implementation</h4><p>Published exams are stored as fixed version snapshots, and timers and deadlines are enforced on the server.</p><h4>Features</h4><p>Question bank, exam builder, autosave, automatic MCQ grading, rubric-based manual grading, proctoring review.</p><h4>Challenges and solutions</h4><p>Disconnections are handled by buffering answers in the browser and recovering them after a refresh.</p><h4>Status</h4><p>Live, with a no-account demo that uses sample data.</p></details>
-        <div class="project-actions"><button type="button" class="btn secondary project-quick-view">Quick View</button><a class="btn primary" href="https://examflow-drab.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a class="btn ghost" href="https://github.com/danishcorder/ExamFlow" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a></div>
+        
+        <div class="project-actions"><a class="btn primary" href="case-examflow.html">Case study →</a><button type="button" class="btn secondary project-quick-view">Quick View</button><a class="btn primary" href="https://examflow-drab.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a class="btn ghost" href="https://github.com/danishcorder/ExamFlow" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a></div>
       </div>
     </article>
-
-    <article class="project-card reveal" id="feedopt" data-category="ai-ml analytics industrial">
-      <div class="project-media-wrap"><div class="concept-art concept-feedopt" aria-hidden="true">min c<sup>T</sup>x</div></div>
-      <div class="project-body">
-        <div class="project-top"><div class="meta-unboxed"><span>Industrial AI</span><span>Optimization research</span><span>In development</span></div><h2>FeedOpt AI</h2></div>
-        <div class="project-facts"><p>Decision support for poultry feed mills: procurement, formulation and manufacturing economics.</p></div>
-        <div class="stack"><span>Mathematical optimization</span><span>Procurement intelligence</span><span>Decision support</span></div>
-        <div class="project-evidence"><span>Flagship in development</span></div>
-        <details class="case-study"><summary>Read case study</summary><h4>Problem</h4><p>Feed mills must balance raw material prices, availability and nutrition requirements when choosing what to buy and how to formulate.</p><h4>Motivation</h4><p>Small changes in a formulation or purchase can affect manufacturing cost across many batches.</p><h4>Proposed solution</h4><p>A decision-support platform linking procurement, feed formulation and raw material use.</p><h4>Mathematical foundation</h4><p>Least-cost formulation can be posed as constrained optimization: minimise ingredient cost subject to nutrient, inclusion and stock limits.</p><h4>Status</h4><p>Research and design. It is not deployed and has no validated performance results.</p></details>
-        <div class="project-actions"><a class="btn ghost" href="contact.html?project=FeedOpt%20AI#enquiry">Discuss this project</a></div>
-      </div>
-    </article>
-
-    <!-- Priority 1: NEXUS Inventory Intelligence -->
-    <article class="project-card reveal" id="nexus" data-category="ai-ml analytics python">
+<article class="project-card reveal" id="nexus" data-category="ai-ml analytics python">
       <div class="project-media-wrap">
-        <img src="assets/images/nexus.webp" width="1280" height="720" loading="eager" alt="NEXUS Inventory Intelligence web dashboard">
+        <img srcset="assets/images/nexus-640.webp 640w, assets/images/nexus.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/nexus.webp" width="1280" height="720" loading="eager" alt="NEXUS Inventory Intelligence web dashboard">
       </div>
       <div class="project-body">
         <div>
@@ -177,64 +165,9 @@
         </div>
       </div>
     </article>
-
-    <!-- Priority 2: Digital Materials Requisition Intelligence System -->
-    <article class="project-card reveal" id="msm" data-category="industrial python">
+<article class="project-card reveal" id="texgauge" data-category="industrial analytics python">
       <div class="project-media-wrap">
-        <div class="concept-art" aria-hidden="true">Materials requisition</div>
-      </div>
-      <div class="project-body">
-        <div>
-          <div class="project-top">
-            <div class="meta-unboxed">
-              <span>Industrial Software</span>
-              <span aria-hidden="true">·</span>
-              <span>Workflow Digitization</span>
-              <span aria-hidden="true">·</span>
-              <span>Bahria Univ YES Showcase</span>
-            </div>
-            <h2>Digital Materials Requisition Intelligence</h2>
-          </div>
-          <div class="project-facts">
-            <div>
-              <h3>Problem</h3>
-              <p>Manufacturing plants rely on vulnerable manual paper passes for material requests, leading to requisition loss, unauthorized disbursements, and zero auditability.</p>
-            </div>
-            <div>
-              <h3>Solution</h3>
-              <p>A digital industrial requisition platform transforming paper workflows into a structured, traceable software pipeline with operator requests, GM approvals, and digital signatures.</p>
-            </div>
-            <div>
-              <h3>Key Architecture</h3>
-              <p>Automated barcode PDF generation using ReportLab, storekeeper issuance verification, purchase module, and built-in AI operator assistant.</p>
-            </div>
-          </div>
-        </div>
-        <div>
-          <div class="stack">
-            <span>Python</span>
-            <span>FastAPI / SQLite</span>
-            <span>ReportLab Barcode</span>
-            <span>Digital Signatures</span>
-            <span>Role-Based Auth</span>
-          </div>
-          <div class="project-evidence">
-            <span>Demonstrated at Bahria Univ YES</span>
-            <span>Zero-Paper Audit Trail</span>
-            <span>Multi-Stage Sign-Off</span>
-          </div>
-          <div class="project-actions">
-            <!-- TODO: add direct repo URL -->
-            <a class="btn ghost" href="contact.html?project=Digital%20Materials%20Requisition#enquiry">Request Walkthrough →</a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Priority 3: TexGauge IQ -->
-    <article class="project-card reveal" id="texgauge" data-category="industrial analytics python">
-      <div class="project-media-wrap">
-        <img src="assets/images/texgauge.webp" width="1600" height="900" loading="lazy" alt="TexGauge IQ textile quality monitoring dashboard">
+        <img srcset="assets/images/texgauge-640.webp 640w, assets/images/texgauge.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/texgauge.webp" width="1600" height="900" loading="lazy" alt="TexGauge IQ textile quality monitoring dashboard">
       </div>
       <div class="project-body">
         <div>
@@ -284,11 +217,72 @@
         </div>
       </div>
     </article>
-
-    <!-- Priority 4: Commercial Operations & Dispatch Platform -->
-    <article class="project-card reveal" id="client-solution" data-category="python analytics">
+<h2 class="more-title">More projects</h2>
+<article class="project-card mini reveal" id="feedopt" data-category="ai-ml analytics industrial">
+      <div class="project-media-wrap"><div class="concept-art concept-feedopt" aria-hidden="true">min c<sup>T</sup>x</div></div>
+      <div class="project-body">
+        <div class="project-top"><div class="meta-unboxed"><span>Industrial AI</span><span>Optimization research</span><span>In development</span></div><h2>FeedOpt AI</h2></div>
+        <div class="project-facts"><p>Decision support for poultry feed mills: procurement, formulation and manufacturing economics.</p></div>
+        <div class="stack"><span>Mathematical optimization</span><span>Procurement intelligence</span><span>Decision support</span></div>
+        <div class="project-evidence"><span>Flagship in development</span></div>
+        <details class="case-study"><summary>Read case study</summary><h4>Problem</h4><p>Feed mills must balance raw material prices, availability and nutrition requirements when choosing what to buy and how to formulate.</p><h4>Motivation</h4><p>Small changes in a formulation or purchase can affect manufacturing cost across many batches.</p><h4>Proposed solution</h4><p>A decision-support platform linking procurement, feed formulation and raw material use.</p><h4>Mathematical foundation</h4><p>Least-cost formulation can be posed as constrained optimization: minimise ingredient cost subject to nutrient, inclusion and stock limits.</p><h4>Status</h4><p>Research and design. It is not deployed and has no validated performance results.</p></details>
+        <div class="project-actions"><a class="btn ghost" href="contact.html?project=FeedOpt%20AI#enquiry">Discuss this project</a></div>
+      </div>
+    </article>
+<article class="project-card mini reveal" id="msm" data-category="industrial python">
       <div class="project-media-wrap">
-        <img src="assets/images/client-solution.jpg" width="1376" height="768" loading="lazy" alt="Commercial Operations and Dispatch Platform">
+        <div class="concept-art" aria-hidden="true">Materials requisition</div>
+      </div>
+      <div class="project-body">
+        <div>
+          <div class="project-top">
+            <div class="meta-unboxed">
+              <span>Industrial Software</span>
+              <span aria-hidden="true">·</span>
+              <span>Workflow Digitization</span>
+              <span aria-hidden="true">·</span>
+              <span>Bahria Univ YES Showcase</span>
+            </div>
+            <h2>Digital Materials Requisition Intelligence</h2>
+          </div>
+          <div class="project-facts">
+            <div>
+              <h3>Problem</h3>
+              <p>Manufacturing plants rely on vulnerable manual paper passes for material requests, leading to requisition loss, unauthorized disbursements, and zero auditability.</p>
+            </div>
+            <div>
+              <h3>Solution</h3>
+              <p>A digital industrial requisition platform transforming paper workflows into a structured, traceable software pipeline with operator requests, GM approvals, and digital signatures.</p>
+            </div>
+            <div>
+              <h3>Key Architecture</h3>
+              <p>Automated barcode PDF generation using ReportLab, storekeeper issuance verification, purchase module, and built-in AI operator assistant.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="stack">
+            <span>Python</span>
+            <span>FastAPI / SQLite</span>
+            <span>ReportLab Barcode</span>
+            <span>Digital Signatures</span>
+            <span>Role-Based Auth</span>
+          </div>
+          <div class="project-evidence">
+            <span>Demonstrated at Bahria Univ YES</span>
+            <span>Zero-Paper Audit Trail</span>
+            <span>Multi-Stage Sign-Off</span>
+          </div>
+          <div class="project-actions"><a class="btn primary" href="case-requisition.html">Case study →</a>
+            <!-- TODO: add direct repo URL -->
+            <a class="btn ghost" href="contact.html?project=Digital%20Materials%20Requisition#enquiry">Request Walkthrough →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+<article class="project-card mini reveal" id="client-solution" data-category="python analytics">
+      <div class="project-media-wrap">
+        <img srcset="assets/images/client-solution-640.webp 640w, assets/images/client-solution.jpg 1376w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/client-solution.jpg" width="1376" height="768" loading="lazy" alt="Commercial Operations and Dispatch Platform">
       </div>
       <div class="project-body">
         <div>
@@ -342,9 +336,7 @@
         </div>
       </div>
     </article>
-
-    <!-- Priority 5: Portfolio Management Copilot -->
-    <article class="project-card reveal" id="portfolio-copilot" data-category="analytics python">
+<article class="project-card mini reveal" id="portfolio-copilot" data-category="analytics python">
       <div class="project-media-wrap">
         <div class="concept-art" aria-hidden="true">Portfolio copilot</div>
       </div>
@@ -392,11 +384,9 @@
         </div>
       </div>
     </article>
-
-    <!-- Project 6: Machine Learning Atlas -->
-    <article class="project-card reveal" id="ml-atlas" data-category="ai-ml python">
+<article class="project-card mini reveal" id="ml-atlas" data-category="ai-ml python">
       <div class="project-media-wrap">
-        <img src="assets/images/ml-atlas.webp" width="1600" height="900" loading="lazy" alt="Machine Learning Atlas interactive visual tool">
+        <img srcset="assets/images/ml-atlas-640.webp 640w, assets/images/ml-atlas.webp 1280w" sizes="(max-width: 860px) 100vw, 660px" src="assets/images/ml-atlas.webp" width="1600" height="900" loading="lazy" alt="Machine Learning Atlas interactive visual tool">
       </div>
       <div class="project-body">
         <div>
@@ -444,9 +434,7 @@
         </div>
       </div>
     </article>
-
-    <!-- Project 7: Production Telemetry & Shift Forecasting -->
-    <article class="project-card reveal" id="production-forecast" data-category="analytics industrial python">
+<article class="project-card mini reveal" id="production-forecast" data-category="analytics industrial python">
       <div class="project-media-wrap">
         <div class="concept-art" aria-hidden="true">Production forecasting</div>
       </div>
@@ -494,9 +482,7 @@
         </div>
       </div>
     </article>
-
-    <!-- Project 8: Smart Factory Environmental & Utility Monitor -->
-    <article class="project-card reveal" id="water-management" data-category="industrial python">
+<article class="project-card mini reveal" id="water-management" data-category="industrial python">
       <div class="project-media-wrap">
         <div class="concept-art concept-utility" aria-hidden="true">Utility monitor</div>
       </div>
@@ -544,8 +530,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" id="fraudshield" data-category="ai-ml">
+<article class="project-card mini reveal" id="fraudshield" data-category="ai-ml">
       <div class="project-media-wrap"><div class="concept-art concept-fraudshield" aria-hidden="true">Scam warning</div></div>
       <div class="project-body">
         <div class="project-top"><div class="meta-unboxed"><span>AI research</span><span>Public protection</span><span>R&amp;D concept</span></div><h2>FraudShield PK</h2></div>
@@ -565,10 +550,7 @@
 
 <!-- FLOATING DANISH AI AGENT CHATBOT LAUNCHER -->
 <div class="fab-stack">
-<button class="chat-launcher-btn" id="chat-launcher-btn" type="button" aria-label="Open Danish AI Assistant">
-  <img src="assets/images/profile-dp.jpg" alt="Danish AI" class="chat-launcher-avatar">
-  <span>Ask Danish AI</span>
-</button>
+
   <a class="wa-fab" href="https://wa.me/923267370173?text=Hi%20Muhammad%20Danish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Chat with Muhammad Danish on WhatsApp">
     <span class="wa-fab-label" aria-hidden="true">Chat on WhatsApp</span>
     <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>

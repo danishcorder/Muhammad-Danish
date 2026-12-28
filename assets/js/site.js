@@ -174,6 +174,15 @@
     });
   }
 
+  // Load YouTube only when asked
+  document.querySelectorAll('.video-facade').forEach(btn => btn.addEventListener('click', () => {
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.video}?autoplay=1`;
+    frame.title = 'DactyloVox video';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    btn.replaceWith(frame);
+  }));
+
   // Contact form
   const form = document.getElementById('contact-form');
   if (form) {

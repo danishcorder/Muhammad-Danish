@@ -17,6 +17,9 @@ export default defineConfig(() => {
       rollupOptions: {
         input: {
           main: path.resolve(rootDir, 'index.html'),
+          caseDv: path.resolve(rootDir, 'case-dactylovox.html'),
+          caseEf: path.resolve(rootDir, 'case-examflow.html'),
+          caseReq: path.resolve(rootDir, 'case-requisition.html'),
           about: path.resolve(rootDir, 'about.html'),
           contact: path.resolve(rootDir, 'contact.html'),
           education: path.resolve(rootDir, 'education.html'),
