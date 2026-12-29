@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 /* ==========================================================================
    LINEAR / VERCEL INSPIRED DESIGN SYSTEM
@@ -200,8 +199,6 @@ h1, h2, h3, h4 {
   padding: 6px 14px 6px 18px;
   border: 1px solid var(--line);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   border-radius: var(--radius-pill);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -250,7 +247,7 @@ h1, h2, h3, h4 {
   font-size: 0.88rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: all 0.15s ease;
+  transition: 0.15s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .nav-links a:hover {
@@ -292,7 +289,7 @@ body.light-theme .nav-links .active-page {
   display: grid;
   place-items: center;
   color: var(--text-secondary);
-  transition: all 0.15s ease;
+  transition: 0.15s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .theme-toggle:hover,
@@ -323,7 +320,7 @@ body.light-theme .nav-links .active-page {
   font-size: 0.88rem;
   letter-spacing: -0.01em;
   white-space: nowrap;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.2s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
   text-decoration: none;
   cursor: pointer;
 }
@@ -587,7 +584,7 @@ body.light-theme .nav-links .active-page {
   color: var(--text-secondary);
   font-size: 0.78rem;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: 0.15s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .prompt-chip:hover {
@@ -637,8 +634,6 @@ body.light-theme .nav-links .active-page {
   left: 18px;
   right: 18px;
   background: color-mix(in srgb, var(--bg) 80%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   padding: 10px 14px;
@@ -695,7 +690,7 @@ body.light-theme .nav-links .active-page {
   font-size: 0.84rem;
   font-weight: 500;
   color: var(--text-secondary);
-  transition: all 0.18s ease;
+  transition: 0.18s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .filter-btn:hover {
@@ -725,12 +720,10 @@ body.light-theme .nav-links .active-page {
   gap: 32px;
   padding: 24px;
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
   overflow: hidden;
 }
 
@@ -834,7 +827,7 @@ body.light-theme .nav-links .active-page {
   font-weight: 500;
   color: var(--text-secondary);
   font-family: var(--font-mono);
-  transition: all 0.15s ease;
+  transition: 0.15s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .stack span:hover,
@@ -864,14 +857,12 @@ body.light-theme .nav-links .active-page {
 .compact-project-card {
   border: 1px solid var(--line);
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .compact-project-card:hover {
@@ -1004,12 +995,10 @@ body.light-theme .nav-links .active-page {
   gap: 36px;
   padding: 32px;
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .experience-card:hover {
@@ -1104,12 +1093,10 @@ body.light-theme .nav-links .active-page {
 .degree-card {
   padding: 26px;
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  transition: all 0.2s ease;
+  transition: 0.2s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .education-card:hover,
@@ -1142,12 +1129,10 @@ body.light-theme .nav-links .active-page {
 .skill-group {
   padding: 26px;
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  transition: all 0.2s ease;
+  transition: 0.2s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .skill-group:hover {
@@ -1188,8 +1173,6 @@ body.light-theme .nav-links .active-page {
   border-radius: var(--radius-lg);
   border: 1px solid var(--line-strong);
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   box-shadow: var(--shadow-md);
   margin-top: 36px;
 }
@@ -1205,14 +1188,12 @@ body.light-theme .nav-links .active-page {
   padding: 28px;
   border: 1px solid var(--line);
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border-radius: var(--radius-lg);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   min-height: 190px;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.2s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
   position: relative;
 }
 
@@ -1286,7 +1267,7 @@ body.light-theme .nav-links .active-page {
   font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.2s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .chat-launcher-btn:hover {
@@ -1321,7 +1302,7 @@ body.light-theme .nav-links .active-page {
   opacity: 0;
   pointer-events: none;
   transform: translateY(16px) scale(0.97);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1); transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .chat-drawer.open {
@@ -1458,7 +1439,7 @@ body.light-theme .nav-links .active-page {
   color: var(--text-secondary);
   font-size: 0.74rem;
   cursor: pointer;
-  transition: all 0.12s ease;
+  transition: 0.12s ease; transition-property: color, background-color, border-color, transform, opacity;
 }
 
 .chat-suggestion-chip:hover {
@@ -1516,8 +1497,6 @@ body.light-theme .nav-links .active-page {
   inset: 0;
   z-index: 1100;
   background: rgba(3, 7, 18, 0.82);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1954,7 +1933,7 @@ h1, h2, h3, .brand { font-family: 'Instrument Sans', system-ui, sans-serif; }
 .hero-portrait-card { background: none; border: 0; padding: 0; box-shadow: none; border-radius: 4px; aspect-ratio: auto; }
 .hero-portrait-card:hover { transform: none; }
 .hero-portrait-card img { border-radius: 4px; aspect-ratio: 4 / 5; object-fit: cover; }
-.hero-portrait-card .floating-meta-badge, body.light-theme .floating-meta-badge { position: static; background: none; border: 0; border-radius: 0; backdrop-filter: none; box-shadow: none; padding: 10px 0 0; }
+.hero-portrait-card .floating-meta-badge, body.light-theme .floating-meta-badge { position: static; background: none; border: 0; border-radius: 0; box-shadow: none; padding: 10px 0 0; }
 body.light-theme .floating-meta-badge strong { color: var(--text) !important; }
 body.light-theme .floating-meta-badge span { color: var(--muted); }
 .floating-meta-badge strong { color: var(--text) !important; }
@@ -2081,3 +2060,26 @@ body.light-theme .floating-meta-badge span { color: var(--muted); }
 @keyframes thread { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes pulse { 50% { transform: scale(1.35); } }
 main > .case:first-child:has(+ .case) { max-width: 860px; } main > .case:first-child:has(+ .case) p { color: var(--text-secondary); }
+
+/* Content is visible immediately; no waiting on scroll effects */
+.reveal, .reveal.revealed { opacity: 1; transform: none; transition: border-color 0.2s; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-grid > *:first-child > *, .page-hero > *, .hero-visual { animation-duration: 0.4s; animation-delay: 0s; }
+}
+
+/* Closing band and footer match the header */
+.contact-cta, .callout, .site-footer {
+  --text: #f7f5ee; --text-secondary: #d3d6ea; --muted: #a9afd0; --accent: #f0b23e; --primary: #f0b23e; --bg: #17214d;
+  --line: rgba(255,255,255,0.14); --line-strong: rgba(255,255,255,0.3);
+  color: var(--text); background: #17214d;
+}
+.section.contact-cta, .section.callout { border: 0; border-radius: 0; box-shadow: 0 0 0 100vmax #17214d; clip-path: inset(0 -100vmax); margin-bottom: 0; padding-block: 56px; padding-inline: 0; }
+.contact-cta h2, .callout h2, .site-footer strong { color: var(--text); }
+.contact-cta p, .callout p, .site-footer p, .site-footer span, .site-footer a { color: var(--text-secondary); }
+.site-footer { border-top: 1px solid var(--line); margin-top: 0; }
+.contact-cta .btn, .callout .btn { background: transparent !important; color: var(--text) !important; border: 1px solid var(--line-strong) !important; }
+.contact-cta .btn.primary, .callout .btn.primary { background: #f0b23e !important; border-color: #f0b23e !important; color: #17214d !important; }
+main > section:last-child { margin-bottom: 0; }
+main { padding-bottom: 0; }
+main .contact-cta, main .callout { max-width: 1180px; width: 100%; margin: 24px auto 0; border: 0; border-radius: 0; box-shadow: 0 0 0 100vmax #17214d; clip-path: inset(0 -100vmax); padding: 56px 24px; }
+main > section:has(> .contact-cta, > .callout) { padding-bottom: 0; }
