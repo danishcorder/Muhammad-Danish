@@ -101,7 +101,9 @@ npm run build
 
 ## SEO / GEO
 
-- **Canonical URLs are clean URLs** (no `.html`): the site uses Vercel `cleanUrls`, so canonical tags, `og:url`, internal links, and the sitemap all point to `https://muhammaddanish-sage.vercel.app/`, `/about`, `/projects`, `/experience`, `/skills`, `/education`, `/contact`, `/case-dactylovox`, `/case-examflow`, and `/case-requisition`.
+- **Target queries (tiers):** Tier 1 (ownable now): "Muhammad Danish" + role/location variants, "Forward Deployed Engineer in Pakistan" (`/forward-deployed-engineer`), "AI Engineer in Multan". Tier 2 (grow into): "Forward Deployed Engineer" and "AI engineer" without qualifiers — these are global, high-competition queries; the strategy is entity/picture signals (Person schema `ImageObject`, image sitemap entries, captioned portraits), the FDE landing page, case studies, and external corroboration (LinkedIn/GitHub/YouTube), not keyword stuffing.
+
+- **Canonical URLs are clean URLs** (no `.html`): the site uses Vercel `cleanUrls`, so canonical tags, `og:url`, internal links, and the sitemap all point to `https://muhammaddanish-sage.vercel.app/`, `/about`, `/projects`, `/experience`, `/skills`, `/education`, `/contact`, `/case-dactylovox`, `/case-examflow`, `/case-requisition`, and `/forward-deployed-engineer`.
 - **Sitemap:** `https://muhammaddanish-sage.vercel.app/sitemap.xml` (source: `public/sitemap.xml`, mirrored at repo root `sitemap.xml`). Update `lastmod` when page content changes materially.
 - **Robots:** `public/robots.txt` (mirrored at repo root) allows all crawlers, explicitly including GPTBot, ClaudeBot, and PerplexityBot, and references the sitemap.
 - **llms.txt:** `https://muhammaddanish-sage.vercel.app/llms.txt` (source: `public/llms.txt`) is a concise, factual entity summary of Muhammad Danish for AI answer engines. Keep it in sync with the About and Projects pages; do not add unverified metrics.

@@ -29,6 +29,7 @@
 ## Pages
 
 - [Home](https://muhammaddanish-sage.vercel.app/)
+- [Forward Deployed Engineer in Pakistan](https://muhammaddanish-sage.vercel.app/forward-deployed-engineer): what a Forward Deployed Engineer does, how Muhammad Danish works with factory and operations teams, proof of work, engagement models, and FAQs.
 - [About](https://muhammaddanish-sage.vercel.app/about)
 - [Projects](https://muhammaddanish-sage.vercel.app/projects)
 - [Experience](https://muhammaddanish-sage.vercel.app/experience)

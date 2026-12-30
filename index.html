@@ -16,10 +16,12 @@
   <meta property="og:image" content="https://muhammaddanish-sage.vercel.app/assets/images/og-cover.webp">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Muhammad Danish — Industrial AI Engineer &amp; Forward Deployed Engineer">
   <meta name="twitter:description" content="Muhammad Danish is an Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan, building factory AI, automation and Python software for industrial workflows.">
   <meta name="twitter:image" content="https://muhammaddanish-sage.vercel.app/assets/images/og-cover.webp">
+  <meta name="twitter:image:alt" content="Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan">
   <title>Muhammad Danish — Industrial AI Engineer &amp; Forward Deployed Engineer</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +61,11 @@
       "@id": "https://muhammaddanish-sage.vercel.app/#person",
       "name": "Muhammad Danish",
       "url": "https://muhammaddanish-sage.vercel.app/",
-      "image": "https://muhammaddanish-sage.vercel.app/assets/images/profile-photo.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://muhammaddanish-sage.vercel.app/assets/images/profile-photo.jpg",
+        "caption": "Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan"
+      },
       "jobTitle": "Industrial AI Engineer and Forward Deployed Engineer",
       "description": "Muhammad Danish is an Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan, building factory AI, automation and Python software for industrial workflows.",
       "email": "muhammaddanish2327@gmail.com",
@@ -202,7 +208,7 @@
       <h1>I turn factory&#8209;floor problems into working AI software.</h1>
 
       <div class="hero-role-identity">
-        Industrial AI Engineer, Forward Deployed Engineer and Python Developer
+        Industrial AI Engineer, <a href="/forward-deployed-engineer">Forward Deployed Engineer in Pakistan</a> and Python Developer
       </div>
 
       <p class="hero-lead-text">
@@ -235,8 +241,9 @@
 
     <!-- Hero Portrait Frame -->
     <div class="hero-visual reveal">
-      <div class="hero-portrait-card">
-        <img src="assets/images/profile-hero.webp" width="680" height="680" alt="Portrait of Muhammad Danish" fetchpriority="high">
+      <figure class="hero-portrait-card" style="margin:0;">
+        <img src="assets/images/profile-hero.webp" width="680" height="680" alt="Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan" title="Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan" fetchpriority="high">
+        <figcaption style="font-size:0.85rem;color:var(--muted);padding-top:6px;">Muhammad Danish — Industrial AI Engineer &amp; Forward Deployed Engineer, Multan, Pakistan</figcaption>
         <div class="floating-meta-badge">
           <div>
             <strong>BS Mathematics · BZU</strong>
@@ -247,7 +254,7 @@
             <span>Automation Intern</span>
           </div>
         </div>
-      </div>
+      </figure>
     </div>
 
   </div>

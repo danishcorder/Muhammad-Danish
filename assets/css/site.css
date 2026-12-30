@@ -2177,3 +2177,13 @@ main > section:has(> .contact-cta, > .callout) { padding-bottom: 0; }
     transition: none !important;
   }
 }
+
+/* Portrait figure with visible name/role caption (entity + image search) */
+.about-portrait-figure { margin: 0 0 20px; }
+.about-portrait-figure .about-portrait { margin-bottom: 8px; }
+.about-portrait-figure figcaption { font-size: 0.85rem; color: var(--muted); max-width: 320px; margin-inline: auto; text-align: center; }
+@media (min-width: 900px) {
+  .about-portrait-figure { float: right; width: 300px; margin: 0 0 24px 36px; }
+  .about-portrait-figure .about-portrait { float: none; margin: 0 0 8px; }
+  .about-portrait-figure figcaption { margin-inline: 0; text-align: left; }
+}

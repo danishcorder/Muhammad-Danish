@@ -1,12 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://muhammaddanish-sage.vercel.app/</loc>
     <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/profile-photo.jpg</image:loc>
+      <image:title>Muhammad Danish</image:title>
+      <image:caption>Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/profile-hero.webp</image:loc>
+      <image:title>Muhammad Danish</image:title>
+      <image:caption>Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://muhammaddanish-sage.vercel.app/forward-deployed-engineer</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/profile-hero.webp</image:loc>
+      <image:title>Muhammad Danish, Forward Deployed Engineer in Pakistan</image:title>
+      <image:caption>Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://muhammaddanish-sage.vercel.app/about</loc>
     <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/about-portrait.webp</image:loc>
+      <image:title>Muhammad Danish</image:title>
+      <image:caption>Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/profile-photo.jpg</image:loc>
+      <image:title>Muhammad Danish</image:title>
+      <image:caption>Muhammad Danish, Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://muhammaddanish-sage.vercel.app/projects</loc>
