@@ -22,13 +22,13 @@
 
 ## 🚀 Flagship Projects
 
-### 1. [NEXUS Inventory Intelligence](projects.html#nexus)
+### 1. [NEXUS Inventory Intelligence](https://muhammaddanish-sage.vercel.app/projects#nexus)
 - **Domain**: AI / Machine Learning & Inventory Decision Support
 - **Focus**: Stockout risk prediction using `HistGradientBoosting`, demand forecasting, replenishment recommendations, multi-location inventory balancing, and automated n8n email alerts.
 - **Tech Stack**: Python, Streamlit, Pandas, Scikit-learn, HistGradientBoosting, n8n.
 - **Status**: Evolving Prototype (tested with synthetic multi-location FMCG distribution data).
 
-### 2. [Digital Materials Requisition Intelligence System](projects.html#msm)
+### 2. [Digital Materials Requisition Intelligence System](https://muhammaddanish-sage.vercel.app/projects#msm)
 - **Domain**: Industrial Software & Workflow Automation
 - **Focus**: End-to-end factory requisition digitization: operator requests, GM approvals, digital signatures, automated barcode PDF generation (ReportLab), and storekeeper verification.
 - **Recognition**: Presented at the **Bahria University YES (Youth Entrepreneurship Scheme) Competition**.
@@ -96,3 +96,14 @@ npm run dev
 # Build for production
 npm run build
 ```
+
+---
+
+## SEO / GEO
+
+- **Canonical URLs are clean URLs** (no `.html`): the site uses Vercel `cleanUrls`, so canonical tags, `og:url`, internal links, and the sitemap all point to `https://muhammaddanish-sage.vercel.app/`, `/about`, `/projects`, `/experience`, `/skills`, `/education`, `/contact`, `/case-dactylovox`, `/case-examflow`, and `/case-requisition`.
+- **Sitemap:** `https://muhammaddanish-sage.vercel.app/sitemap.xml` (source: `public/sitemap.xml`, mirrored at repo root `sitemap.xml`). Update `lastmod` when page content changes materially.
+- **Robots:** `public/robots.txt` (mirrored at repo root) allows all crawlers, explicitly including GPTBot, ClaudeBot, and PerplexityBot, and references the sitemap.
+- **llms.txt:** `https://muhammaddanish-sage.vercel.app/llms.txt` (source: `public/llms.txt`) is a concise, factual entity summary of Muhammad Danish for AI answer engines. Keep it in sync with the About and Projects pages; do not add unverified metrics.
+- **Structured data:** the homepage carries `WebSite`, `ProfilePage`, `Person`, and `FAQPage` JSON-LD matching the visible FAQ section. Keep the schema answers identical to the visible text.
+- **After deploying SEO changes:** in Google Search Console, resubmit the sitemap (Sitemaps → enter `sitemap.xml` → Submit), then use URL Inspection → Request Indexing for the homepage and any changed key pages. Check Coverage/Pages and Performance reports over the following days; indexing and ranking changes are not instant.

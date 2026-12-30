@@ -67,7 +67,7 @@
     });
   }
 
-  // Interactive Project Filter (Supports projects.html and index.html)
+  // Interactive Project Filter (Supports the projects and home pages)
   const filterButtons = document.querySelectorAll('.filter-btn');
   const projectCards = document.querySelectorAll('.project-card, .compact-project-card');
 

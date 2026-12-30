@@ -2146,3 +2146,34 @@ main > section:has(> .contact-cta, > .callout) { padding-bottom: 0; }
 @media (min-width: 900px) { .about-portrait { float: right; width: 260px; height: 260px; margin: 0 0 24px 36px; } main > .case:first-child:has(+ .case) { max-width: 960px; } }
 .about-portrait { width: 100%; max-width: 320px; height: auto; aspect-ratio: 4 / 5; border-radius: 12px; margin-inline: auto; }
 @media (min-width: 900px) { .about-portrait { width: 300px; height: auto; margin: 0 0 24px 36px; } }
+
+
+/* FAQ (visible Q&A for visitors and AI answer engines) */
+.faq-list { display: grid; gap: 12px; max-width: 860px; }
+.faq-item { background: var(--card-solid); border: 1px solid var(--line-strong); border-radius: 10px; padding: 4px 20px; }
+.faq-item summary { cursor: pointer; font-weight: 600; padding: 14px 0; color: var(--text); }
+.faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.faq-item p { color: var(--text-secondary); margin: 0 0 16px; }
+
+/* Reveal safety: content must never stay hidden without JS or with reduced motion */
+@media (scripting: none) {
+  .reveal, .reveal.revealed,
+  .feature-grid .project-card.reveal:not(.revealed),
+  .more-grid .project-card.reveal:not(.revealed) {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .reveal.revealed,
+  .feature-grid .project-card.reveal:not(.revealed),
+  .more-grid .project-card.reveal:not(.revealed),
+  .hero-grid > *:first-child > *, .page-hero > *, .hero-visual {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

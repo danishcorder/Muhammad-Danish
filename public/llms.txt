@@ -1,0 +1,45 @@
+# Muhammad Danish
+
+> Muhammad Danish is an Industrial AI Engineer and Forward Deployed Engineer in Multan, Pakistan, and a BS Mathematics student at Bahauddin Zakariya University (BZU) who builds AI and automation software for factory and industrial workflows.
+
+## About
+
+- Name: Muhammad Danish
+- Role: Industrial AI Engineer, Forward Deployed Engineer and Python Developer
+- Location: Multan, Punjab, Pakistan
+- Education: BS Mathematics, Bahauddin Zakariya University (BZU), 2023-2027
+- Internship: Masood Spinning Mill (Mahmood Group), Kabirwala, June-August 2026 — textile production and quality workflows, digital sample-weight recording (CV%, G/Y%, Hank Roving), requisition and production-reporting systems
+- Award: 2nd place, CASPAM AI Hackathon, 12-13 December 2026, for DactyloVox (team of three)
+- Recognition: Bahria University YES Showcase (Digital Materials Requisition System); HEC Need-Based Scholarship; Prime Minister's Youth Laptop Scheme
+- Languages: English (fluent), Urdu (fluent), Chinese (basic)
+- Availability: global AI Engineer, Forward Deployed Engineer, Python Developer and AI/ML roles, plus contract software automation and industrial AI projects
+- Email: muhammaddanish2327@gmail.com
+- GitHub: https://github.com/danishcorder
+- LinkedIn: https://www.linkedin.com/in/muhammad-danish-0b3727376
+- CV: https://muhammaddanish-sage.vercel.app/assets/documents/Muhammad-Danish-CV.pdf
+
+## Key projects
+
+- [DactyloVox](https://muhammaddanish-sage.vercel.app/case-dactylovox): hand signs to spoken sentences and speech to live captions in English and Urdu; 2nd place, CASPAM AI Hackathon.
+- [ExamFlow](https://muhammaddanish-sage.vercel.app/case-examflow): multi-institution platform for building, running, grading and publishing examinations.
+- [Digital Materials Requisition](https://muhammaddanish-sage.vercel.app/case-requisition): traceable requisition, approval and audit workflow for textile manufacturing.
+- [NEXUS Inventory Intelligence](https://muhammaddanish-sage.vercel.app/projects#nexus): FMCG stockout-risk prediction, demand forecasting, anomaly detection and replenishment recommendations.
+- [All projects](https://muhammaddanish-sage.vercel.app/projects): industrial AI, textile quality monitoring (TexGauge IQ), commercial operations software, and other prototypes and research.
+
+## Pages
+
+- [Home](https://muhammaddanish-sage.vercel.app/)
+- [About](https://muhammaddanish-sage.vercel.app/about)
+- [Projects](https://muhammaddanish-sage.vercel.app/projects)
+- [Experience](https://muhammaddanish-sage.vercel.app/experience)
+- [Skills](https://muhammaddanish-sage.vercel.app/skills)
+- [Education](https://muhammaddanish-sage.vercel.app/education)
+- [Contact](https://muhammaddanish-sage.vercel.app/contact)
+- [DactyloVox case study](https://muhammaddanish-sage.vercel.app/case-dactylovox)
+- [ExamFlow case study](https://muhammaddanish-sage.vercel.app/case-examflow)
+- [Digital Materials Requisition case study](https://muhammaddanish-sage.vercel.app/case-requisition)
+
+## Contact
+
+- [Contact page](https://muhammaddanish-sage.vercel.app/contact)
+- Email: muhammaddanish2327@gmail.com

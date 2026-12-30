@@ -26,6 +26,7 @@ export default defineConfig(() => {
           experience: path.resolve(rootDir, 'experience.html'),
           projects: path.resolve(rootDir, 'projects.html'),
           skills: path.resolve(rootDir, 'skills.html'),
+          notFound: path.resolve(rootDir, '404.html'),
         },
       },
     },
