@@ -69,4 +69,18 @@
     <loc>https://muhammaddanish-sage.vercel.app/case-requisition</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
+  <url>
+    <loc>https://muhammaddanish-sage.vercel.app/case-msm-inventory</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/msm-dashboard.webp</image:loc>
+      <image:title>MSM Inventory &amp; Acquisition System dashboard by Muhammad Danish</image:title>
+      <image:caption>MSM Inventory and Acquisition System GM dashboard — live system, seeded demo data</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://muhammaddanish-sage.vercel.app/assets/images/msm-stock.webp</image:loc>
+      <image:title>MSM Inventory &amp; Acquisition System stock and ledger</image:title>
+      <image:caption>Stock balances and append-only ledger — live system, seeded demo data</image:caption>
+    </image:image>
+  </url>
 </urlset>

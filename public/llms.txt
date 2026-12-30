@@ -23,6 +23,7 @@
 - [DactyloVox](https://muhammaddanish-sage.vercel.app/case-dactylovox): hand signs to spoken sentences and speech to live captions in English and Urdu; 2nd place, CASPAM AI Hackathon.
 - [ExamFlow](https://muhammaddanish-sage.vercel.app/case-examflow): multi-institution platform for building, running, grading and publishing examinations.
 - [Digital Materials Requisition](https://muhammaddanish-sage.vercel.app/case-requisition): traceable requisition, approval and audit workflow for textile manufacturing.
+- [MSM Inventory & Acquisition System](https://muhammaddanish-sage.vercel.app/case-msm-inventory): pilot-ready inventory and purchasing system for a spinning mill — worker request to confirmed handover and purchase request to goods receipt, GM approval gates, append-only stock ledger, 9 roles, English/Urdu RTL, FastAPI + PostgreSQL on-premises. Live demo with seeded demo data: https://msm-inventory-system.vercel.app
 - [NEXUS Inventory Intelligence](https://muhammaddanish-sage.vercel.app/projects#nexus): FMCG stockout-risk prediction, demand forecasting, anomaly detection and replenishment recommendations.
 - [All projects](https://muhammaddanish-sage.vercel.app/projects): industrial AI, textile quality monitoring (TexGauge IQ), commercial operations software, and other prototypes and research.
 
@@ -39,6 +40,7 @@
 - [DactyloVox case study](https://muhammaddanish-sage.vercel.app/case-dactylovox)
 - [ExamFlow case study](https://muhammaddanish-sage.vercel.app/case-examflow)
 - [Digital Materials Requisition case study](https://muhammaddanish-sage.vercel.app/case-requisition)
+- [MSM Inventory & Acquisition System case study](https://muhammaddanish-sage.vercel.app/case-msm-inventory)
 
 ## Contact
 
